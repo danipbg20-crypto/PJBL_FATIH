@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Nusantara</title>
+    <link rel="stylesheet" href="wisata.css">
+</head>
+<body>
+    <header>
+        <h1>Wisata Nusantara</h1>
+        <nav class="menu">
+        <div class="logo"></div>
+        <ul class="nav-links">
+            <li><a href="#beranda">Tentang</a></li>
+            <li><a href="#tempat wisata">Tempat Wisata</a></li>
+            <li><a href="#ulasan">Ulasan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+    </header>
+    <section id="beranda">
+        <h2>Selamat Datang</h2>
+        <img src="wsn.jpeg" alt="Wisata Nusantara" class="gambar-wisata">
+        <p>Selamat datang di Wisata Nusantara, tempat terbaik untuk menemukan keindahan alam dan budaya
+        Indonesia. Jelajahi berbagai destinasi wisata menarik di seluruh nusantara,
+        mulai dari pantai yang memukau hingga</p>
+    </section>
+    <section id="tempat wisata">
+    <h2>Tempat Wisata</h2>
+    <div class="container">
+
+    <div class="card">
+        <img src="ft1.jfif" alt="Borobudur">
+        <h3>Candi Borobudur</h3>
+        <p>HTM Rp 50.000</p>
+        <p>Candi Buddha terbesar di dunia yang memiliki nilai sejarah tinggi.</p>
+    </div>
+
+    <div class="card">
+        <img src="ft2.jfif" alt="Bali">
+        <h3>Raja Ampat</h3>
+        <p>HTM Rp 45.000</p>
+        <p>Raja Ampat adalah destinasi wisata bahari yang terkenal dengan keindahan bawah lautnya.</p>
+    </div>
+
+    <div class="card">
+        <img src="ft3.jfif" alt="Komodo">
+        <h3>Wisata Komodo</h3>
+        <p>HTM Rp 40.000</p>
+        <p>Destinasi wisata alam yang terkenal dengan keberadaan naga komodo.</p>
+    </div>
+
+    <div class="card">
+        <img src="ft4.jfif" alt="Kawah Ijen">
+        <h3>Kawah Ijen</h3>
+        <p>HTM Rp 45.000</p>
+        <p>Kawah Ijen adalah destinasi wisata alam yang terkenal dengan efek bioluminesensi di malam hari.</p>
+    </div>
+    <div class="card">
+        <img src="ft5.jfif" alt="Bromo">
+        <h3>Bromo</h3>
+        <p>HTM Rp30.000</p>
+        <p>Bromo adalah destinasi wisata alam yang terkenal dengan pemandangan gunung berapi yang menakjubkan.</p>
+    </div>
+   
+    </section>
+    <section id="ulasan">
+        <div class="form-container">
+    <h2>Form Ulasan</h2>
+    <form>
+                <label>Nama:</label>
+                <input type="text" name="nama" placeholder="Masukkan nama" required>
+
+                <label>Ulasan:</label>
+                <textarea name="ulasan" rows="4" placeholder="Tulis ulasan..." required></textarea>
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+
+    </section>
+        
+<section id="hasil">
+    <h2>Hasil Ulasan</h2>
+    <div id="hasil-ulasan"></div>
+</section>
+
+    <section id="kontak">
+        <h2>Kontak</h2>
+        <p>Hubungi kami untuk informasi lebih lanjut tentang destinasi wisata yang Anda minati.</p>
+    </section>
+
+    <footer>
+        <p>&copy; Dinas Pariwisata Indonesia | Travel Lokal.</p>
+    </footer>
+
+    <script src="form.js"></script>
+    
+</body>
+</html>

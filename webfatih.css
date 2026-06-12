@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #0f172a;
+    border-bottom: 1px solid #1e293b;
+    z-index: 1000;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 1.8rem;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Section Umum */
+section {
+    padding: 100px 10%;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #38bdf8;
+    border-left: 4px solid #38bdf8;
+    padding-left: 20px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    padding-top: 120px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    border-left: none;
+    padding-left: 0;
+}
+
+.hero-text span {
+    color: #38bdf8;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 15px 0;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+    transform: translateY(-3px);
+}
+
+.hero-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+}
+
+/* About Section */
+.about-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.about-box p {
+    margin-bottom: 15px;
+}
+
+.about-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Galery & Projects */
+.skills-list, .project-list {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 200px;
+    transition: 0.3s;
+    border: 1px solid #334155;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Khusus Galery */
+.galery .skills-list {
+    justify-content: center;
+    align-items: stretch;
+}
+
+.galery .card {
+    flex: 0 0 250px;
+    text-align: center;
+}
+
+.galery .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 12px 0;
+    display: block;
+    transition: 0.3s;
+}
+
+.galery .card img:hover {
+    transform: scale(1.05);
+}
+
+/* Form Biodata */
+.form-biodata {
+    max-width: 550px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form-biodata label {
+    font-weight: bold;
+    color: #e2e8f0;
+    margin-top: 5px;
+}
+
+.form-biodata input,
+.form-biodata textarea,
+.form-biodata select {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    color: black;
+    font-size: 14px;
+}
+
+.form-biodata textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.gender-group {
+    display: flex;
+    gap: 25px;
+    padding: 8px 0;
+}
+
+.gender-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e2e8f0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.gender-option input {
+    width: auto;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+/* Hobi Group */
+.hobi-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 8px 0;
+}
+
+.hobi-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e2e8f0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.hobi-option input {
+    width: auto;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.form-biodata button {
+    margin-top: 15px;
+    padding: 12px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    color: #0f172a;
+    transition: 0.3s;
+}
+
+.form-biodata button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Hasil Biodata */
+#hasilUlasan {
+    margin-top: 20px;
+}
+
+.hasil-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.hasil-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.hasil-card p {
+    margin-bottom: 8px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 5px;
+}
+
+/* Kontak Section (di bawah hasil biodata) */
+.kontak-section {
+    padding-top: 0;
+}
+
+.kontak-box {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 30px;
+    border-radius: 16px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: 1px solid #38bdf8;
+}
+
+.kontak-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.1rem;
+}
+
+.kontak-item .ikon {
+    font-size: 2rem;
+}
+
+.kontak-item p {
+    color: #e2e8f0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1e293b;
+    margin-top: 40px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+    
+    nav a {
+        margin: 0 10px;
+    }
+    
+    section {
+        padding: 80px 5%;
+    }
+    
+    .hero {
+        padding-top: 150px;
+    }
+    
+    .hero-text h2 {
+        font-size: 32px;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    .form-biodata {
+        padding: 20px;
+    }
+    
+    .gender-group, .hobi-group {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
